@@ -8,7 +8,7 @@ source code — it only collects bug reports and feature requests.
 | Mod | What it does | Download |
 | --- | --- | --- |
 | **BB — Better Bazaar** | Lunar Seer pings show the destination map, lunar spending is free on the host (Bazaar, Newt Altars, Lunar Pods), and every possible Newt Altar location is marked | [llmons-bb](https://thunderstore.io/c/riskofrain2/p/llmons/bb/) |
-| **PNP — Ping and Pickup** | Permanent local pings for loot, host-side press-to-pickup, and a guard against handing the wrong equipment to an Equipment Drone | [llmons-pnp](https://thunderstore.io/c/riskofrain2/p/llmons/pnp/) |
+| **PNP — Ping and Pickup** | Permanent local pings for loot, host-side press-to-pickup, and a guard against handing equipment that has no effect on an Equipment Drone | [llmons-pnp](https://thunderstore.io/c/riskofrain2/p/llmons/pnp/) |
 | **qol** | Automatic Meditate for Seeker, automatic perfect reload for Railgunner, automatic Retool for MUL-T | [llmons-qol](https://thunderstore.io/c/riskofrain2/p/llmons/qol/) |
 
 All three only need [BepInExPack](https://thunderstore.io/c/riskofrain2/p/bbepis/BepInExPack/).
