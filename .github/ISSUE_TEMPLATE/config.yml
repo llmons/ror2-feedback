@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Downloads and settings reference
+    url: https://thunderstore.io/c/riskofrain2/p/llmons/
+    about: Each mod's Thunderstore page documents every setting and its default value.
+  - name: How to get a LogOutput.log
+    url: https://github.com/llmons/ror2-feedback#how-to-get-a-log
+    about: A log is what makes most bug reports actionable.

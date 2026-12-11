@@ -1,0 +1,95 @@
+name: Bug report
+description: Something in bb, pnp or qol does not behave the way its Thunderstore page says.
+title: "[Bug] "
+labels: ["type: bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only the fields with a red asterisk are required. A log is usually what makes a report
+        actionable.
+
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      description: Which mod is affected?
+      options:
+        - BB — Better Bazaar
+        - PNP — Ping and Pickup
+        - qol
+        - Not sure, or more than one
+    validations:
+      required: true
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      description: Shown on the Thunderstore page and in your mod manager.
+      placeholder: "0.3.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+
+  - type: input
+    id: game-version
+    attributes:
+      label: Game version and DLC
+      description: The version is in the bottom corner of the main menu.
+      placeholder: "1.4.1, both DLCs installed"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: Were you the host?
+      description: Some features are decided by the host, so this changes what is expected to work.
+      options:
+        - Singleplayer
+        - Multiplayer — I was the host
+        - Multiplayer — I was a client
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest sequence that reliably shows the problem.
+      placeholder: |
+        1. Start a run as ...
+        2. Go to ...
+        3. ...
+    validations:
+      required: false
+
+  - type: input
+    id: other-mods
+    attributes:
+      label: Other mods installed
+      description: List the main ones, especially anything that touches the same systems.
+      placeholder: "R2API, BetterUI, ..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: LogOutput.log
+      description: |
+        Paste the log here, or drag the file into this box.
+        r2modman: Settings → Debug → "Copy LogOutput contents to clipboard".
+        Manual install: `BepInEx/LogOutput.log` in the game folder.
+        Multiplayer: attach the host's log and one client's log.
+      render: text
+    validations:
+      required: true
